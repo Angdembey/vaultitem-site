@@ -1,99 +1,278 @@
 {
-  "release": "VaultItem 1.2",
-  "prepared": "2026-11-13",
-  "publication": "Website media published to GitHub Pages on 2026-11-13. App Store build 1.2.0 (14) upload is processing in App Store Connect.",
-  "source": "VaultItem-1.2-Source-Media iPhone App Store previews, refreshed Home screenshots, Header and Search Results artwork, and resized 1.2 unlock screenshot",
-  "fictionalData": true,
+  "release": "VaultItem 1.3 (build 15)",
+  "prepared": "2026-11-25",
+  "publication": "Local website pages and media refreshed for release 1.3; website publishing remains a separate step.",
+  "newMediaSource": "App Store-ready 1.3 titled screenshot stories and preview videos from VaultItem-1.3-Source-Media/app-store-ready-Final.",
   "files": [
     {
-      "file": "unlock-vaultitem.jpg",
-      "source": "VaultItem-1.2-Source-Media/iPhone/resized/iPhone-SS00-Unlock-VaultItem-Authenticate-by-FaceId-Passcode.png",
-      "sha256": "8c57386e624a4c9be6080da0ad1c0592ae8a43af6db58932da0ef680bc36213f"
+      "file": "media/ask.webp",
+      "sha256": "ae93c3a17d69219a4e6992a8ef325f8e079deb78ee27e849d37ad92c943703ba",
+      "bytes": 62934
     },
     {
-      "file": "preview-capture.mp4",
-      "source": "VaultItem-1.2-Source-Media/Preview/App-Store-Upload-Ready/iPhone_AP01_Capture-Preview-Share.mp4",
-      "sha256": "2793c13b185ed0ea9a3eac272ba785574ca436b4d3d629037c70f9214a3a4c43"
+      "file": "media/capture.webp",
+      "sha256": "a3e2736ce7407086736d17ec4a6eadd5208e22f23646aaf70afd1fef3f29ba1a",
+      "bytes": 58998
     },
     {
-      "file": "preview-capture-poster.jpg",
-      "source": "VaultItem-1.2-Source-Media/Preview/App-Store-Upload-Ready/iPhone_AP01_Capture-Preview-Share.mp4 (still at 00:00:05)",
-      "sha256": "adcc63badfc41df175599e9a6d4e9b24f869695dc980bd8f84413f95f9f1d59a"
+      "file": "media/dashboard.webp",
+      "sha256": "f6b52a962248ddf71694044311b91e70567e2edfb3d4d405866189c9a2732d12",
+      "bytes": 63690
     },
     {
-      "file": "preview-vault.mp4",
-      "source": "VaultItem-1.2-Source-Media/Preview/App-Store-Upload-Ready/iPhone_AP02_Private-Vault.mp4",
-      "sha256": "e85fd53abcd04d437f1cf99b6c1dd1623e248baed82028cd93206637754ec453"
+      "file": "media/document.webp",
+      "sha256": "1f5cc8b0775cf2c69ee0b4d132b3b905d942d01d3e6a319f168a94fae28ff8cb",
+      "bytes": 120322
     },
     {
-      "file": "preview-vault-poster.jpg",
-      "source": "VaultItem-1.2-Source-Media/Preview/App-Store-Upload-Ready/iPhone_AP02_Private-Vault.mp4 (still at 00:00:05)",
-      "sha256": "b2b7f7c844de90f7c9fc652de6b8efb239eed7a255b720a8898e5c58095adade"
+      "file": "media/documents.mp4",
+      "sha256": "81b3fdbe5d0fcaf16482e83e01545848457b2e8290cb76728b150cb67cd3ab66",
+      "bytes": 365838
     },
     {
-      "file": "preview-organize.mp4",
-      "source": "VaultItem-1.2-Source-Media/Preview/App-Store-Upload-Ready/iPhone_AP03_Organize-Find-Remember.mp4",
-      "sha256": "041d8fad6fdfed20b28bc0de357e652236df35b6e326f06fcecbae5f8c71b12b"
+      "file": "media/duo-capture.mp4",
+      "sha256": "51606cd9e11dc0b3be93b75b94848462358a5191d7363eaf21fb555519d91164",
+      "bytes": 333992
     },
     {
-      "file": "preview-organize-poster.jpg",
-      "source": "VaultItem-1.2-Source-Media/Preview/App-Store-Upload-Ready/iPhone_AP03_Organize-Find-Remember.mp4 (still at 00:00:05)",
-      "sha256": "c34962ceb2da78c63eb2ad6cbdf0909567e208bfab157e42af6e769f49091afe"
+      "file": "media/duo-folded.webp",
+      "sha256": "2baf28ed2648048525b65330507eb598a17a08de120c247cfe31f5f648e0c4b1",
+      "bytes": 64492
     },
     {
-      "file": "home-iphone.jpg",
-      "source": "VaultItem-1.2-Source-Media/iPhone/resized/iPhone-SS01_Home.png",
-      "size": [
-        1179,
-        2556
-      ],
-      "sha256": "6ff4508905c4af63aa52a98a1bfcbf231d2eb7f3505963ca304b3334b5f66767"
+      "file": "media/duo-open.webp",
+      "sha256": "a580efd89c097c0f17dac026457f83d583420fa282372011af9ed7ff588c8720",
+      "bytes": 79008
     },
     {
-      "file": "home-ipad.jpg",
-      "source": "VaultItem-1.2-Source-Media/iPad/iPad-SS01_Home.png",
-      "size": [
-        2064,
-        2752
-      ],
-      "sha256": "00a61d24be1212d7cee3160a9b900f7e326c10e6f6d3b0f75f04ac95a9ae362e"
+      "file": "media/home-duo.jpg",
+      "sha256": "c820c0b937465daf4812c18298c348b529336d98ac2412e44289a92367fdc7fb",
+      "bytes": 610799
     },
     {
-      "file": "home-duo.jpg",
-      "source": "VaultItem-1.2-Source-Media/Duo/Duo-SS01_Home.png",
-      "size": [
-        2007,
-        2853
-      ],
-      "sha256": "c820c0b937465daf4812c18298c348b529336d98ac2412e44289a92367fdc7fb"
+      "file": "media/home-ipad.jpg",
+      "sha256": "00a61d24be1212d7cee3160a9b900f7e326c10e6f6d3b0f75f04ac95a9ae362e",
+      "bytes": 536045
     },
     {
-      "file": "product-page-header.png",
-      "source": "VaultItem-1.2-Source-Media/Preview/Header-Results/VaultItem-Product-Page-Header.png",
-      "size": [
-        3840,
-        1646
-      ],
-      "sha256": "23b872e6ed6d8348efe27275d13aa729e2c869e69348f667b877730e860dc834"
+      "file": "media/home-iphone.jpg",
+      "sha256": "6ff4508905c4af63aa52a98a1bfcbf231d2eb7f3505963ca304b3334b5f66767",
+      "bytes": 447551
     },
     {
-      "file": "search-results.png",
-      "source": "VaultItem-1.2-Source-Media/Preview/Header-Results/VaultItem-Search-Results.png",
-      "size": [
-        1920,
-        1280
-      ],
-      "sha256": "47d88c7532b9ccab31a87db88d85d1723cf619359b786e6208dc2717e3f26978"
+      "file": "media/home.webp",
+      "sha256": "f70ac391e26b17a5ba0f94302cdbc3bb4dd76899da99399befb182861d0ebc48",
+      "bytes": 74634
+    },
+    {
+      "file": "media/item-details.webp",
+      "sha256": "ef1f5b3ae44eb9fe64f790558e9fd2a36b17cb7adb1bdc423469d747a9352d9c",
+      "bytes": 54992
+    },
+    {
+      "file": "media/legends.webp",
+      "sha256": "358b6182c1b7b3203c9693df25cf9a2efd18bf2304bd5dc52cde33eda5648340",
+      "bytes": 55022
+    },
+    {
+      "file": "media/my-stuff.webp",
+      "sha256": "8941a32a66a182dd753b8cea15926fe429d2e7d27ef6539f7869d8f4647ca052",
+      "bytes": 99122
+    },
+    {
+      "file": "media/overview.mp4",
+      "sha256": "6fa02ec3e4969403be73fba4ce9785e0863094df7e3c41bf986f044d13bb0cac",
+      "bytes": 424479
+    },
+    {
+      "file": "media/preview-capture-poster.jpg",
+      "sha256": "adcc63badfc41df175599e9a6d4e9b24f869695dc980bd8f84413f95f9f1d59a",
+      "bytes": 308246
+    },
+    {
+      "file": "media/preview-capture.mp4",
+      "sha256": "2793c13b185ed0ea9a3eac272ba785574ca436b4d3d629037c70f9214a3a4c43",
+      "bytes": 21576758
+    },
+    {
+      "file": "media/preview-organize-poster.jpg",
+      "sha256": "c34962ceb2da78c63eb2ad6cbdf0909567e208bfab157e42af6e769f49091afe",
+      "bytes": 227481
+    },
+    {
+      "file": "media/preview-organize.mp4",
+      "sha256": "041d8fad6fdfed20b28bc0de357e652236df35b6e326f06fcecbae5f8c71b12b",
+      "bytes": 11281794
+    },
+    {
+      "file": "media/preview-vault-poster.jpg",
+      "sha256": "b2b7f7c844de90f7c9fc652de6b8efb239eed7a255b720a8898e5c58095adade",
+      "bytes": 139017
+    },
+    {
+      "file": "media/preview-vault.mp4",
+      "sha256": "e85fd53abcd04d437f1cf99b6c1dd1623e248baed82028cd93206637754ec453",
+      "bytes": 6514066
+    },
+    {
+      "file": "media/product-page-header.png",
+      "sha256": "23b872e6ed6d8348efe27275d13aa729e2c869e69348f667b877730e860dc834",
+      "bytes": 5669479
+    },
+    {
+      "file": "media/reminders.webp",
+      "sha256": "5cfc034e6054056a68fec368fdf7c8a756c61afc56e7e2bb4c18b2ee5cd371db",
+      "bytes": 85722
+    },
+    {
+      "file": "media/search-results.png",
+      "sha256": "47d88c7532b9ccab31a87db88d85d1723cf619359b786e6208dc2717e3f26978",
+      "bytes": 2365358
+    },
+    {
+      "file": "media/search.webp",
+      "sha256": "32619259636d75c5a8966950902f659ff705c77f4f9e7fa6a61b84e60f48c87e",
+      "bytes": 86068
+    },
+    {
+      "file": "media/settings.webp",
+      "sha256": "f5969bc1b3d985a5eb9434b69bda48a80eea125bdf8796f6feec0f236c2ebb80",
+      "bytes": 141124
+    },
+    {
+      "file": "media/unlock-vaultitem.jpg",
+      "sha256": "8c57386e624a4c9be6080da0ad1c0592ae8a43af6db58932da0ef680bc36213f",
+      "bytes": 313982
+    },
+    {
+      "file": "media/v1.3/duo-01.jpg",
+      "sha256": "0097a80dde37119d8ae59fbb8e2e1107e34dbd8c93a5c454c680288f1206aac3",
+      "bytes": 614681
+    },
+    {
+      "file": "media/v1.3/duo-02.jpg",
+      "sha256": "34734ca41a1c544c8dc18cbf7d5ababc391ded7a1f15f4b2b6e24b77beb225a9",
+      "bytes": 564878
+    },
+    {
+      "file": "media/v1.3/duo-03.jpg",
+      "sha256": "bc901da9002f44ba6b053c9920642be885b2a5b9a0c568ba4c9f538a4b2533ce",
+      "bytes": 585966
+    },
+    {
+      "file": "media/v1.3/ipad-01.jpg",
+      "sha256": "b52f4649b62bcd8fb21c7aaadb354cadfd5c9b53a8c68b105a4fde7b74009116",
+      "bytes": 588501
+    },
+    {
+      "file": "media/v1.3/ipad-02.jpg",
+      "sha256": "32236d42bf2fd14759b9b8c8359ec60c990395663671d50a1dbc3be727c99460",
+      "bytes": 765145
+    },
+    {
+      "file": "media/v1.3/ipad-03.jpg",
+      "sha256": "7fed27d5e985a729c6748f6c2a81dc8cddd875e2cc78ce4890a8b01f4ba05465",
+      "bytes": 773256
+    },
+    {
+      "file": "media/v1.3/ipad-10.jpg",
+      "sha256": "4565cad5f202e32894b58f0749b86b52a279804c2400c171e74eb9084d118621",
+      "bytes": 806553
+    },
+    {
+      "file": "media/v1.3/iphone-01.jpg",
+      "sha256": "716d0fecb25b51ec210bbc064cece2a1fa32812c2e9848994fdb82b18179cbbe",
+      "bytes": 545422
+    },
+    {
+      "file": "media/v1.3/iphone-02.jpg",
+      "sha256": "467a8e23af5faa430ab8965dc9a6cc184ab54b8092a042a798711b7eecea0d38",
+      "bytes": 444404
+    },
+    {
+      "file": "media/v1.3/iphone-03.jpg",
+      "sha256": "7a4f3cec44a9e2b4ecb92924004cc99c31e357c211742658b4a801bcbd24a917",
+      "bytes": 479385
+    },
+    {
+      "file": "media/v1.3/iphone-08.jpg",
+      "sha256": "73b7cb2073b282a6cbe36f223786f8c1b8a7748de81fc4eeef0e27ab53e7d65b",
+      "bytes": 513598
+    },
+    {
+      "file": "media/v1.3/iphone-09.jpg",
+      "sha256": "26ff3967beb18a5a4750b0ee5d35c805212cf831ba90d283abbe13c0b5f8b9a4",
+      "bytes": 562436
+    },
+    {
+      "file": "media/v1.3/iphone-10.jpg",
+      "sha256": "61adbcba86069d1c189a00c011c7cf6fc9283c77c66b32dcc9f9ce844faf1a8a",
+      "bytes": 413429
+    },
+    {
+      "file": "media/v1.3/iphone-6.3-inch-01.jpg",
+      "sha256": "bc4c11a9c1efd28365e92cb99c65a0c30c155abd7384ee0b3e1fd40448189ce0",
+      "bytes": 467645
+    },
+    {
+      "file": "media/v1.3/iphone-6.3-inch-02.jpg",
+      "sha256": "98c76dad361f2a43c016acd3163ca2ef019cbf7a5fb28b29d2d175efe358157b",
+      "bytes": 389296
+    },
+    {
+      "file": "media/v1.3/iphone-6.3-inch-03.jpg",
+      "sha256": "cf3535e9dc8aaf4c4ce664c3ec5252d4d02b54ac8d037d804fb53bc85623587c",
+      "bytes": 414818
+    },
+    {
+      "file": "media/v1.3/preview-01.mp4",
+      "sha256": "4422dc164bd5bebb3fb8145f42128bc017b03b2eb3bfbc8a47019a1afb99fae3",
+      "bytes": 6435116
+    },
+    {
+      "file": "media/v1.3/preview-02.mp4",
+      "sha256": "0fc1cb63a1e585f308f98c320cbe1ca8404bdeda1eccc086b2d098290fc745eb",
+      "bytes": 4279374
+    },
+    {
+      "file": "media/v1.3/preview-03.mp4",
+      "sha256": "d3b1db2ebec876163e5da46f16ecb2b64f7f5b4a461a45b2c28f83228735247a",
+      "bytes": 4531117
+    },
+    {
+      "file": "media/vault-backup.webp",
+      "sha256": "b60239723535db93e5da3b539f878de5c8db12979cfec5892af71185f0f703be",
+      "bytes": 63782
+    },
+    {
+      "file": "media/vault-documents.webp",
+      "sha256": "a83a279e0c6b3792bf85c5fec1a93d45c4ecf9b1078f828b8f5d4b8ed6803280",
+      "bytes": 69980
+    },
+    {
+      "file": "media/vault-notes.webp",
+      "sha256": "62d8224e2e6320581951888fa8ed1b03d82367e22a6057b72d898c34dd4fb97d",
+      "bytes": 24452
+    },
+    {
+      "file": "media/vault-other.webp",
+      "sha256": "5ab8c9a2ff9bbfcb8fc51b49c504922c72b9f804f936d5ee045f7a3fa499ae5d",
+      "bytes": 18242
+    },
+    {
+      "file": "media/vault-passwords.webp",
+      "sha256": "eb832faa826424b20e77d3c3f5429bf2ddf0595d99c5377944a7d07fe74f0799",
+      "bytes": 28028
+    },
+    {
+      "file": "media/vault.mp4",
+      "sha256": "9f5339ce4611dc118c7402daf5ae022e315d037f2150f1cac518b95f8e5bd2e7",
+      "bytes": 306562
+    },
+    {
+      "file": "media/vault.webp",
+      "sha256": "532e353ae9415ceece222fb437a711a19b81897e7f6f632590bbaaa136a34b18",
+      "bytes": 70860
     }
-  ],
-  "duo": "The current Duo Home screenshot is included. Duo preview videos use Apple\u2019s standard iPhone preview dimensions; check App Store Connect for their current product-page availability.",
-  "historicalUnusedMedia": "Prior build-12 website media files are retained in the folder but are no longer referenced by the current site.",
-  "websiteBrandIcon": {
-    "source": "app/assets/vaultitem-icon.png",
-    "files": {
-      "assets/app-icon.png": "fd945a699f0b1ee648ccbb461c627cec6a3825873b6af0eabeba20a6efdd39da",
-      "assets/apple-touch-icon.png": "030631c67c1dd11268f8152c25a8c1002b5abfcc98effa7d1a7b79c1faa75d70",
-      "assets/favicon-32.png": "fa59195b3f89def8496da9a077529e4442d0da786f28540eb4817ebbd8f9fcc1"
-    }
-  }
+  ]
 }
